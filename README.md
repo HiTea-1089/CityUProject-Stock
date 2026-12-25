@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="banner.jpeg" width="100%" alt="Stock Market Analysis & Prediction System">
+</div>
+
 # ML and DL Based Stock Analysis and Forecasting
 
 This project implements machine learning and deep learning models to analyze and predict stock market movements, with a focus on S&P 500 futures and Apple stock price data.
